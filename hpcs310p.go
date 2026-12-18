@@ -1,3 +1,4 @@
+// Package hpcs310p reads HPCS-310P spectra over a framed serial connection.
 package hpcs310p
 
 import (
@@ -16,7 +17,7 @@ import (
 )
 
 const (
-	// Длинна бинарного массива замера
+	// Длина бинарного массива замера
 	MEAS_LENGHT = 3000
 	// DATA_OFS - смещение данных измерений в байтах
 	DATA_OFS = 0x28

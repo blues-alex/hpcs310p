@@ -6,7 +6,7 @@ import (
 	"time"
 )
 
-// Condition prepares exactly the next fresh exposure for a v3 profile. The
+// Condition prepares exactly the next fresh exposure for a v3 or v4 profile. The
 // caller owns the light: set every channel to 0.01, settle for at least 600 ms,
 // and supply a callback confirming those levels before START and after readout.
 // On success switch to the working levels, settle, and take the normal measurement.

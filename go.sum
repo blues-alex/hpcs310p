@@ -1,3 +1,5 @@
+github.com/blues-alex/lms6000 v0.1.0 h1:F+kRQMPukV682fs7OOcoFZMFY2SxlFz0mOdxpjOR8WI=
+github.com/blues-alex/lms6000 v0.1.0/go.mod h1:NsazvfqsfUzHOXgboSB2NKO2GiAqXahzod6fUSIqUq8=
 github.com/creack/goselect v0.1.2 h1:2DNy14+JPjRBgPzAd1thbQp4BSIihxcBf0IXhQXDRa0=
 github.com/creack/goselect v0.1.2/go.mod h1:a/NhLweNvqIYMuxcMOuWY516Cimucms3DglDzQP3hKY=
 github.com/davecgh/go-spew v1.1.0 h1:ZDRjVQ15GmhC3fiQ8ni8+OwkZQO4DARzQgrnXU1Liz8=
